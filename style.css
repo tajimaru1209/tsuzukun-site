@@ -1,0 +1,110 @@
+:root {
+  --bg: #f2f6fb;
+  --ink: #17202b;
+  --ink-dim: #5c6b7a;
+  --accent: #2f7fe0;
+  --border: #dbe4ee;
+  --card: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10151c;
+    --ink: #e9eef4;
+    --ink-dim: #9aa8b6;
+    --accent: #5b9bf0;
+    --border: #263140;
+    --card: #171e27;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  line-height: 1.8;
+  padding: 48px 20px 80px;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.updated {
+  font-size: 13px;
+  color: var(--ink-dim);
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 40px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+p, li {
+  font-size: 15px;
+  color: var(--ink-dim);
+}
+
+a {
+  color: var(--accent);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin: 24px 0;
+}
+
+.card p {
+  margin: 4px 0;
+}
+
+.card .label {
+  font-size: 12px;
+  color: var(--ink-dim);
+  letter-spacing: 0.04em;
+}
+
+.card .value {
+  font-size: 16px;
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--ink-dim);
+}
+
+nav.crumbs {
+  font-size: 13px;
+  color: var(--ink-dim);
+  margin-bottom: 32px;
+}
